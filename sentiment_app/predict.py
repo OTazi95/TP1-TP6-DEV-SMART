@@ -51,3 +51,5 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+predict.chemin_modele = chemin_modele  # type: ignore[attr-defined]

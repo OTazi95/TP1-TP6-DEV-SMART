@@ -12,7 +12,7 @@ from sentiment_app.predict import chemin_modele
 MODELE = chemin_modele()
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # la racine : sentiment_app, même sans installation
-from sentiment_app import predict as _module  # noqa: E402
+import sentiment_app.predict as _module  # noqa: E402
 
 if __name__ == "__main__":
     raise SystemExit(_module.main())

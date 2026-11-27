@@ -10,6 +10,8 @@ from pathlib import Path
 
 import pytest
 
+from sentiment_app.predict import predict
+
 RACINE = Path(__file__).resolve().parents[1]
 METRIQUES = RACINE / "models" / "metrics.json"
 MODELE = RACINE / "models" / "sentiment.joblib"
@@ -28,7 +30,6 @@ def lire_metriques() -> dict:
 def predicteur():
     if not MODELE.exists():
         pytest.skip("models/sentiment.joblib absent sur ce poste (normal en CI)")
-    from predict import predict
     return predict
 
 
