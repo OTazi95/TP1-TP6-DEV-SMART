@@ -1,0 +1,17 @@
+﻿.venv/
+.git/
+.dvc/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.env
+.coverage
+notebooks/
+docs/
+tests/
+.venv
